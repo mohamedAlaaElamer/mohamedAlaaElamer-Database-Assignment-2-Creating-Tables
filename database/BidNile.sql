@@ -4,7 +4,6 @@
 
 USE master;
 GO
--- للتجربة عندك بس: بيمسح النسخة القديمة لو موجودة
 IF DB_ID('BidNile') IS NOT NULL
 BEGIN
     ALTER DATABASE BidNile SET SINGLE_USER WITH ROLLBACK IMMEDIATE;
